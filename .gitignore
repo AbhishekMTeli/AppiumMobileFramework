@@ -1,0 +1,46 @@
+# ─── Build Output ───────────────────────────────────────────────
+target/
+*.class
+*.jar
+*.war
+
+# ─── Maven ──────────────────────────────────────────────────────
+.mvn/
+mvnw
+mvnw.cmd
+
+# ─── Test Output ────────────────────────────────────────────────
+reports/
+screenshots/
+videos/
+logs/
+allure-results/
+allure-report/
+
+# ─── App Binaries ───────────────────────────────────────────────
+apps/*.apk
+apps/*.ipa
+apps/*.app
+apps/*.zip
+
+# ─── IDE ────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.code-workspace
+.project
+.classpath
+.settings/
+
+# ─── macOS ──────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+Thumbs.db
+
+# ─── Credentials & Secrets ──────────────────────────────────────
+*.env
+.env
+local.properties
+src/test/resources/config/credentials.properties

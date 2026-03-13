@@ -1,0 +1,55 @@
+{
+  "login": {
+    "validUser": {
+      "username": "test.user@example.com",
+      "password": "TestPassword@123",
+      "displayName": "Test User"
+    },
+    "adminUser": {
+      "username": "admin@example.com",
+      "password": "AdminPass@456",
+      "displayName": "Admin User"
+    },
+    "lockedUser": {
+      "username": "locked.user@example.com",
+      "password": "LockedPass@789",
+      "expectedError": "Your account has been locked."
+    },
+    "invalidUsers": [
+      {
+        "username": "invalid@test.com",
+        "password": "wrong",
+        "error": "Invalid credentials. Please try again."
+      },
+      {
+        "username": "",
+        "password": "password123",
+        "error": "Username is required."
+      }
+    ]
+  },
+  "home": {
+    "expectedTitle": "Home",
+    "lastItemText": "Load More",
+    "expectedItemCount": 10
+  },
+  "profile": {
+    "displayName": "Test User",
+    "email": "test.user@example.com",
+    "updatedName": "Updated User"
+  },
+  "search": {
+    "validQuery": "Mobile Testing",
+    "noResultsQuery": "xyznonexistentquery123",
+    "expectedResultCount": 5
+  },
+  "registration": {
+    "newUser": {
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe.new@example.com",
+      "password": "NewUser@123",
+      "phone": "+1-555-123-4567"
+    }
+  }
+}

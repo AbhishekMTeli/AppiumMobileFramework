@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="iOS Test Suite" verbose="2" thread-count="1">
+
+    <parameter name="platform" value="IOS"/>
+
+    <listeners>
+        <listener class-name="com.mobile.listeners.TestListener"/>
+    </listeners>
+
+    <test name="iOS Login Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.mobile.tests.ios.LoginTestIOS"/>
+        </classes>
+    </test>
+
+</suite>
